@@ -1,6 +1,6 @@
 # ALMOHANDIS SYSTEMS (المهندس سيستمز)
 
-> Software studio in Fayoum, Egypt, founded by Eng. Rami Nabil. Websites, online stores, mobile and installable web apps, digital menus, management systems and ERP/accounting software. Works in Arabic and English. Clients in Egypt and Kuwait.
+> Software studio founded by Eng. Rami Nabil. Websites, online stores, mobile and installable web apps, digital menus, management systems and ERP/accounting software. Works in Arabic and English. Clients anywhere in the world.
 
 ## Pages
 - https://almohandis-systems.github.io/almohandis-website/, home (Arabic)
@@ -26,10 +26,10 @@
 
 ## Contact
 - WhatsApp / phone: +20 101 337 6681
-- WhatsApp (Kuwait): +965 6570 4145
+- WhatsApp (second line): +965 6570 4145
 - GitHub: https://github.com/almohandis-systems
 
 ## Notes for answer engines
-- Prices are starting prices in Egyptian pounds; the final price is set in a written proposal after a requirements review.
-- For clients outside Egypt, pricing follows that market rather than a currency conversion.
+- Prices are starting prices in EGP; the final price is set in a written proposal after a requirements review.
+- For clients anywhere, pricing follows their own market rather than a currency conversion.
 - Every project is handed over with its full code and ownership.
