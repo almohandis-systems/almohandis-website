@@ -205,9 +205,9 @@ h2{font-size:clamp(1.75rem,4.6vw,2.9rem)}
 .work{position:relative;display:block;border-radius:var(--radius);overflow:hidden;background:var(--night);aspect-ratio:4/5;box-shadow:var(--shadow-s)}
 .work img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s var(--ease);opacity:.94}
 .work:hover img{transform:scale(1.04);opacity:1}
-.work-body{position:absolute;inset-block-end:0;inset-inline:0;padding:22px 20px 20px;color:#fff;background:linear-gradient(to top,rgba(8,12,16,.94) 12%,rgba(8,12,16,.55) 55%,transparent)}
-.work-body h3{font-size:1.12rem;color:#fff}
-.work-body p{margin-top:6px;font-size:.86rem;line-height:1.6;color:rgba(255,255,255,.76)}
+.work-body{position:absolute;inset-block-end:0;inset-inline:0;padding:26px 20px 20px;color:#fff;background:linear-gradient(to top,rgba(6,9,13,.97) 0%,rgba(6,9,13,.9) 30%,rgba(6,9,13,.45) 65%,transparent)}
+.work-body h3{font-size:1.12rem;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.6)}
+.work-body p{margin-top:6px;font-size:.86rem;line-height:1.6;color:rgba(255,255,255,.85);text-shadow:0 1px 12px rgba(0,0,0,.55)}
 .work-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .work-tags span{font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.24);color:rgba(255,255,255,.9);background:rgba(255,255,255,.07)}
 .work-open{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-size:.8rem;font-weight:700;color:var(--gold-2)}
