@@ -20,7 +20,8 @@
   --shadow-m:0 24px 60px -34px rgba(16,22,29,.45);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:86px}
+[id]{scroll-margin-top:86px}
 body{
   margin:0;background:var(--bg);color:var(--ink);
   font-family:"Cairo","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
