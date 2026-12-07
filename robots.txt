@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://almohandis-systems.github.io/almohandis-website/sitemap.xml

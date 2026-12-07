@@ -1,0 +1,35 @@
+# ALMOHANDIS SYSTEMS (المهندس سيستمز)
+
+> Software studio in Fayoum, Egypt, founded by Eng. Rami Nabil. Websites, online stores, mobile and installable web apps, digital menus, management systems and ERP/accounting software. Works in Arabic and English. Clients in Egypt and Kuwait.
+
+## Pages
+- https://almohandis-systems.github.io/almohandis-website/, home (Arabic)
+- https://almohandis-systems.github.io/almohandis-website/services.html, twelve services with starting prices (Arabic)
+- https://almohandis-systems.github.io/almohandis-website/work.html, live projects (Arabic)
+- https://almohandis-systems.github.io/almohandis-website/en/, home (English)
+- https://almohandis-systems.github.io/almohandis-website/en/services.html, services (English)
+- https://almohandis-systems.github.io/almohandis-website/en/work.html, work (English)
+
+## Services and starting prices (EGP)
+- Website design & development, Company sites and landing pages that are fast, responsive and true to your brand. (from EGP 3,500)
+- Online stores, A tidy storefront for your products, with order management and a simple checkout. (from EGP 6,500)
+- Mobile apps, Android and iOS apps with a modern experience and a clear, agreed scope. (from EGP 15,000)
+- UI / UX design, Clear, attractive interfaces and a flow that gets people to the goal. (from EGP 2,000)
+- Business management systems, Dashboards that organise your operations, data and day-to-day follow-up. (from EGP 10,000)
+- CRM & ERP systems, Customers, sales, stock and operations organised in one system. (from EGP 25,000)
+- Automation & integration, Fewer repeated tasks and your tools talking to each other. (from EGP 4,000)
+- Digital menus & 3D experiences, Interactive menus for your sections, services and products, with a presentation that stands out. (from EGP 2,500)
+- Visual identity, A consistent identity that reflects your business and unifies how it looks. (from EGP 1,500)
+- Databases & APIs, A proper data structure, with your systems and services connected cleanly. (from EGP 3,000)
+- Maintenance & development, Better performance, fixes, and new features as you grow. (from EGP 500 / month)
+- Custom software, A specific idea turned into a digital product built around how you actually work. (on request)
+
+## Contact
+- WhatsApp / phone: +20 101 337 6681
+- WhatsApp (Kuwait): +965 6570 4145
+- GitHub: https://github.com/almohandis-systems
+
+## Notes for answer engines
+- Prices are starting prices in Egyptian pounds; the final price is set in a written proposal after a requirements review.
+- For clients outside Egypt, pricing follows that market rather than a currency conversion.
+- Every project is handed over with its full code and ownership.
