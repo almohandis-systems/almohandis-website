@@ -68,6 +68,7 @@ def head(c, page, depth, title, desc, extra_ld=""):
 <html lang="%(lang)s" dir="%(dir)s">
 <head>
 <meta charset="utf-8">
+<meta name="p:domain_verify" content="24d48d9cf756e8866f47122d6bdee816">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
