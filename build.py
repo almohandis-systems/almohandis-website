@@ -97,6 +97,7 @@ def head(c, page, depth, title, desc, extra_ld=""):
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="%(depth)sassets/css/site.css">
 %(ld)s
+<script>function umamiClean(type,payload){try{var u=new URL(payload.url,location.origin);var keep=["utm_source","utm_medium","utm_campaign","utm_term","utm_content"];Array.from(u.searchParams.keys()).forEach(function(k){if(keep.indexOf(k)===-1)u.searchParams["delete"](k)});payload.url=u.pathname+(u.searchParams.toString()?"?"+u.searchParams.toString():"")}catch(e){}return payload}</script><script defer src="https://cloud.umami.is/script.js" data-website-id="85601214-0048-4820-bd7f-a569288eccb2" data-before-send="umamiClean"></script><script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href^="whatsapp:"]'):null;if(a&&window.umami){window.umami.track("whatsapp")}},true);</script>
 </head>
 <body>
 """ % dict(lang=lang, dir=c["dir"], title=H.escape(title), desc=H.escape(desc), canonical=canonical,
