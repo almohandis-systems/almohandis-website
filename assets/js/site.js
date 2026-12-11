@@ -67,9 +67,4 @@
       if (window.umami) window.umami.track('whatsapp');
     });
   }
-  // WhatsApp click tracking for Umami
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href^="whatsapp:"]') : null;
-    if (a && window.umami) window.umami.track('whatsapp');
-  }, true);
 })();
