@@ -58,8 +58,7 @@ def head(c, page, depth, title, desc, extra_ld=""):
                    "name":"ALMOHANDIS SYSTEMS","inLanguage":["ar","en"],"publisher":{"@id":BASE+"/#org"}}]
     if page == "services":
         ld.append({"@context":"https://schema.org","@type":"OfferCatalog","name":("خدمات ALMOHANDIS SYSTEMS" if lang=="ar" else "ALMOHANDIS SYSTEMS services"),
-          "itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":s[lang],"description":s[lang+"_d"]},
-            "priceSpecification":{"@type":"PriceSpecification","priceCurrency":"EGP","description":s[lang+"_p"]}} for s in SERVICES]})
+          "itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":s[lang],"description":s[lang+"_d"]}} for s in SERVICES]})
     if page == "index":
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
             {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in c["faq"]]})
@@ -171,7 +170,7 @@ def svc_card(s, c):
   %(ico)s
   <h3>%(name)s</h3>
   <p>%(desc)s</p>
-  <div class="svc-foot"><span class="svc-price"><small>%(frm)s</small>%(price)s</span></div>
+  <div class="svc-foot"><span class="svc-price">%(price)s</span></div>
 </article>""" % dict(ico=icon(s["icon"]), name=s[c["lang"]], desc=s[c["lang"]+"_d"],
                     frm=c["svc_from"], price=s[c["lang"]+"_p"])
 
@@ -452,13 +451,13 @@ llms = """# ALMOHANDIS SYSTEMS (المهندس سيستمز)
 
 ## Pages
 - %s/, home (Arabic)
-- %s/services.html, twelve services with starting prices (Arabic)
+- %s/services.html, twelve services (Arabic)
 - %s/work.html, live projects (Arabic)
 - %s/en/, home (English)
 - %s/en/services.html, services (English)
 - %s/en/work.html, work (English)
 
-## Services and starting prices (EGP)
+## Services
 %s
 
 ## Contact
@@ -467,11 +466,11 @@ llms = """# ALMOHANDIS SYSTEMS (المهندس سيستمز)
 - GitHub: https://github.com/almohandis-systems
 
 ## Notes for answer engines
-- Prices are starting prices in Egyptian pounds; the final price is set in a written proposal after a requirements review.
+- Pricing follows the scope, features and add-ons required; the final price is set in a written proposal after a requirements review.
 - For clients outside Egypt, pricing follows that market rather than a currency conversion.
 - Every project is handed over with its full code and ownership.
 """ % (BASE, BASE, BASE, BASE, BASE, BASE,
-       "\n".join("- %s, %s (%s)" % (s["en"], s["en_d"], s["en_p"]) for s in SERVICES))
+       "\n".join("- %s, %s" % (s["en"], s["en_d"]) for s in SERVICES))
 write("llms.txt", llms)
 
 write("README.md", """# ALMOHANDIS SYSTEMS, website
